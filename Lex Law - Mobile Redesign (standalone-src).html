@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lex Law — Mobile Redesign</title>
+<template id="__bundler_thumbnail" data-bg-color="#0a0a0c">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#0a0a0c"/>
+    <g transform="translate(600 400)">
+      <circle r="180" fill="rgba(233,185,73,0.10)"/>
+      <circle r="120" fill="rgba(233,185,73,0.18)"/>
+      <g transform="translate(-60 -70)">
+        <path d="M60 0 L75 42 L120 50 L84 78 L94 124 L60 100 L26 124 L36 78 L0 50 L45 42 Z" fill="#e9b949"/>
+      </g>
+      <text x="0" y="180" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="600" fill="#f4f1ea" letter-spacing="0.04em">LEX</text>
+    </g>
+  </svg>
+</template>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  /* Override tweaks panel sizing so it sits OUTSIDE the phone frame on the right */
+  .twk-panel { transform-origin: bottom right; }
+</style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- React + Babel (pinned) -->
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+  <!-- Tweaks panel helpers -->
+  <script type="text/babel" src="tweaks-panel.jsx"></script>
+
+  <!-- App pieces -->
+  <script type="text/babel" src="icons.jsx"></script>
+  <script type="text/babel" src="shell.jsx"></script>
+  <script type="text/babel" src="screen-home.jsx"></script>
+  <script type="text/babel" src="screen-cases.jsx"></script>
+  <script type="text/babel" src="screen-lex.jsx"></script>
+  <script type="text/babel" src="screen-docs.jsx"></script>
+  <script type="text/babel" src="screen-intel.jsx"></script>
+  <script type="text/babel" src="app.jsx"></script>
+</body>
+</html>
